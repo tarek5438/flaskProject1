@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+    <style>
+        .del-btn {
+            border: none;
+            border-radius: 5px;
+            padding: 0 10px;
+            background-color: rgb(176, 0, 0);
+            color: white;
+            transition: 0.3s;
+        }
+        .del-btn:active {
+        scale: 0.9;
+        background-color: rgb(87, 1, 1);        }
+    </style>
+</head>
+
+<body>
+    <h1>Messages</h1>
+
+    <table border="2" style="margin: 0 auto;">
+        <thead>
+            <tr>
+                <th>id</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Message</th>
+                <th></th>
+            </tr>
+        </thead>
+
+        {% for x in data %}
+        <tr>
+            <td>{{x[0]}}</td>
+            <td>{{x[1]}}</td>
+            <td>{{x[2]}}</td>
+            <td>{{x[3]}}</td>
+            <td>
+                <form action="/delete/{{x[0]}}" method="POST" onsubmit="return confirm('Are you sure you want to delete this message ?')">
+                    <button class="del-btn" type="submit">🗑</button>
+                </form>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+    <form action="/delete_all" method="POST" onsubmit="return confirm('Are you sure you want to delete all messages ?')">
+        <button type="submit">Delete All Messages</button>
+    </form>
+</body>
+
+</html>

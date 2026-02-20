@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{url_for('static',filename = 'style.css')}}">
+</head>
+<body>
+    <a class="logout" href="/logout">Logout</a>
+    <span>Hi {{user}}</span>
+    <h1>welcome to flak project</h1>
+    <p>this is a flask app</p>
+    <a href="/contact">Contact Us</a>
+    <a href="/about">go to about page</a>
+</body>
+</html>

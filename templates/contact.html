@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body class="contactBody">
+    <h1>Contact Us</h1>
+    <form class="contactForm" action="/contact" method="POST">
+        <div>
+          <label for="">Name</label>
+        <input class="input" type="text" name="username" placeholder="Enter Your Name ....." required>  
+        </div>
+        <div>
+            <label for="">Email</label>
+        <input class="input" type="email" name="email" placeholder="Enter Your Email ....." required>
+        </div>
+   
+  
+        <textarea class="textarea" name="message" placeholder="Enter Your Message ....." required></textarea>
+     
+
+        <button class="btn" type="submit">Send message</button>
+    </form>
+     <a class="contact-to-home" href="/">↩ Home</a>
+</body>
+</html>

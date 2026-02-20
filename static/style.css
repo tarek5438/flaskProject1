@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Marhey:wght@300..700&display=swap');
+* {
+    font-family: Marhey;
+}
+h1,p{
+    text-align: center;
+}
+body{
+    text-align: center;
+    background-color : rgb(1, 227, 155);
+}
+a{
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(135deg,#234C6A,#456882);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 1s;
+}
+a:hover{
+    background: linear-gradient(135deg,#234c6ab9,#456882ac);
+}
+a:active{
+    scale: 0.9;
+}
+h1{
+    color: hsl(64, 100%, 51%);
+    transition: 1s;
+    text-shadow: 0 2px 2px rgba(0, 0, 0, 0.437);
+}
+
+
+.contactForm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: hsl(175, 100%, 31%);
+    width: fit-content;
+    padding: 30px;
+    gap: 5px;
+    border-radius: 10px;
+    border: 10px double hsl(175, 100%, 50%);
+}
+.contactBody {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.input {
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    width: 300px;
+    outline: none;
+}
+.textarea {
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    width: 300px;
+    outline: none;
+}
+
+.btn {
+    background: linear-gradient(135deg,#fff311,#dedb0a);
+    color: black;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+
+}
+.btn:hover{
+    background: linear-gradient(135deg,#d1c70d,#a8a506);
+    color: white;
+}
+.btn:active{
+    scale: 0.9;
+}
+.contact-to-home {
+    margin-top: 20px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+
+textarea {
+    margin-left: 50px;
+}
+label {
+    color: white;
+}
+
+.logout {
+    margin-top: 20px;
+    position: absolute;
+    right: 0;
+    top: 0;
+}

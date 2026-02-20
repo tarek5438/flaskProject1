@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Marhey:wght@300..700&display=swap');
+
+        * {
+            font-family: Marhey;
+
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(235, 235, 235);
+        }
+
+        div {
+            background-color: white;
+            width: fit-content;
+            margin: 20px auto;
+            padding: 50px 30px;
+            height: 250px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            box-shadow: 0 0 10px 4px rgb(177, 175, 175);
+            border-radius: 10px;
+
+        }
+
+        h1 {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            font-size: 20px;
+        }
+
+        h3 {
+            margin-top: 20px;
+            font-weight: normal;
+        }
+
+        input {
+            width: 250px;
+            border: none;
+            border-bottom: 3px solid;
+            padding: 5px;
+        }
+
+        input:focus {
+            outline: none;
+        }
+
+        button {
+            border: none;
+            border-radius: 5px;
+            padding: 8px 16px;
+            background-color: rgb(0, 72, 255);
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: rgb(1, 34, 117);
+        }
+
+        button:active {
+            scale: 0.95;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Register</h1>
+    <div class="container">
+        <form action="/register" method="POST">
+            <h3>Username</h3>
+            <input type="text" placeholder="username" name="username" required>
+            <h3>Password</h3>
+            <input type="password" placeholder="********" name="password" required>
+            <br>
+            <button style="margin-top:10px"  type="submit">Register</button>
+        </form>
+        <span style="margin-top:20px">you have an account</span>
+        <a  href="/login">Login</a>
+    </div>
+</body>
+
+</html>
